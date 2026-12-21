@@ -1,0 +1,4 @@
+/tmp/bprbuild/bad_abstract/Main.java:35: error: Gonderi is abstract; cannot be instantiated
+        new Gonderi("KG000001", "Ali Kaya", "Ayşe Demir", 2.0);
+        ^
+1 error

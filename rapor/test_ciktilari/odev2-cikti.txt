@@ -1,0 +1,38 @@
+BPR217 Ödev 2 | Arda Akbaba | 250053425
+------------------------------
+Takip: KG104501 | Alıcı: Ece Akın
+Ücret: 64.00 TL | Teslim: 3 gün
+------------------------------
+------------------------------
+Takip: KG104502 | Alıcı: Selin Koç
+Ücret: 76.00 TL | Teslim: 3 gün
+------------------------------
+------------------------------
+Takip: KG104503 | Alıcı: Deniz Kaya
+Ücret: 144.00 TL | Teslim: 0 gün
+------------------------------
+------------------------------
+Takip: KG104504 | Alıcı: Mert Şen
+Ücret: 130.00 TL | Teslim: 1 gün
+------------------------------
+------------------------------
+Takip: KG104505 | Alıcı: Barış Yıldız
+Ücret: 200.00 TL | Teslim: 2 gün
+------------------------------
+------------------------------
+Takip: KG104506 | Alıcı: Derya Acar
+Ücret: 130.00 TL | Teslim: 2 gün
+------------------------------
+------------------------------
+Takip: KG104507 | Alıcı: Deniz Kaya
+Ücret: 395.00 TL | Teslim: 7 gün
+------------------------------
+------------------------------
+Takip: KG104508 | Alıcı: Selin Koç
+Ücret: 200.00 TL | Teslim: 7 gün
+------------------------------
+Toplam ciro: 1339.00 TL
+En pahalı gönderi: KG104507
+Ortalama teslim: 3.13 gün
+Aynı gün ekspres: 1
+İlk gönderinin %15 indirimli ücreti: 54.40 TL
